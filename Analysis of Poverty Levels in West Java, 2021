@@ -1,0 +1,32 @@
+📊 Analysis of Poverty Levels in West Java, 2021
+This project explores poverty levels across regencies and cities in West Java Province in 2021 using official data published by Statistics Indonesia (BPS). The analysis aims to identify regions with the highest and lowest poverty rates, understand poverty distribution across regions, and provide insights into socioeconomic conditions throughout West Java.
+Analysis Performed:
+Processing poverty percentage data across regencies and cities
+Regional poverty ranking analysis
+Calculation of average poverty rates
+Identification of the top 5 regions with the highest poverty rates
+Identification of the top 5 regions with the lowest poverty rates
+Data visualization using Bar Charts
+Statistical interpretation of findings
+
+The analysis reveals that Tasikmalaya Regency recorded the highest poverty rate at 13.13%, followed by Kuningan Regency (13.10%) and Indramayu Regency (13.04%). In contrast, Depok City had the lowest poverty rate at 2.58%, followed by Bandung City (4.37%) and Bekasi City (4.74%). The average poverty rate in West Java during 2021 was 8.97%. These findings indicate noticeable socioeconomic disparities among regions across the province.
+Differences in poverty levels across regions may be influenced by factors such as urbanization, regional economic structures, employment opportunities, access to education, and balanced regional development. Urban areas generally tend to have lower poverty rates compared to regions that rely heavily on agriculture and traditional economic sectors.
+
+Tools & Methods:
+Microsoft Excel
+Data Cleaning & Sorting
+Ranking Analysis
+Descriptive Statistics
+Bar Chart Visualization
+
+Skills Gained:
+Data Analysis
+Data Visualization
+Statistical Interpretation
+Microsoft Excel
+Descriptive Statistics
+Socioeconomic Data Analysis
+Regional Data Analysis
+Public Data Analysis
+
+#PovertyAnalysis #WestJava #JawaBarat #BPS #OpenData #GovernmentData #SocioeconomicAnalysis #RegionalAnalysis #Research #Portfolio #DataScience #PublicPolicy
